@@ -1,12 +1,30 @@
-# Robô NAV L293N
+ROBÔ AUTÔNOMO DESVIADOR DE OBSTÁCULOS (2WD)
+Autora: Larissa Garcia
 
-Robô autônomo usando a plataforma Arduino que consegue perceber o ambiente e se deslocar desviando dos obstáculos.
+Protótipo de robô móvel autônomo baseado em Arduino Uno, projetado para detectar obstáculos frontais via sensor ultrassônico e realizar manobras de desvio de forma independente.
 
-Autor(a)
-Larissa Garcia
+SIMULADOR DO PROJETO
+Tinkercad: https://www.tinkercad.com/things/invBzOSE0IA/editel?sharecode=Kj92mwuKZbjVXS_dOkEqTM0XBMpRXM-g7xOwKI_o54s
 
-Simulador do projeto
+COMO FUNCIONA
 
-https://www.tinkercad.com/things/invBzOSE0IA/editel?sharecode=Kj92mwuKZbjVXS_dOkEqTM0XBMpRXM-g7xOwKI_o54s
+Monitoramento: O sensor ultrassônico (HC-SR04) mede continuamente a distância à frente.
 
-<img width="1920" height="814" alt="Robô NAV - Projeto" src="https://github.com/user-attachments/assets/3b498f99-1b82-4954-8214-014885105296" />
+Caminho Livre (>= 30 cm): O robô segue em frente com o LED indicador apagado.
+
+Obstáculo Detectado (< 30 cm): O robô acende o LED de alerta, para por 1 segundo, gira para a direita durante 300 ms e retoma a navegação.
+
+MATERIAIS PRINCIPAIS
+
+1x Chassi Robótico 2WD (2 motores DC + roda boba)
+
+1x Arduino Uno R3
+
+1x Driver Ponte H (L293D / L293N)
+
+1x Sensor Ultrassônico HC-SR04
+
+1x Mini Protoboard, interruptor deslizante e suporte para 6 pilhas AA (9V)
+
+DOCUMENTAÇÃO
+Consulte a Wiki do repositório para detalhes da montagem mecânica e elétrica, ou acompanhe o progresso na aba Issues.
